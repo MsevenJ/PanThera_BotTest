@@ -49,7 +49,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "dobot_interface_panel::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-dobot_interface_panel-Debug-c87a5e5b8aaf289e25cf.json",
+					"jsonFile" : "target-dobot_interface_panel-Debug-4eef6034afb56916c421.json",
 					"name" : "dobot_interface_panel",
 					"projectIndex" : 0
 				},
@@ -70,7 +70,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "dobot_interface_test::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-dobot_interface_test-Debug-433471f944457fdd6dd3.json",
+					"jsonFile" : "target-dobot_interface_test-Debug-1815ad31c82924e50c8b.json",
 					"name" : "dobot_interface_test",
 					"projectIndex" : 0
 				},
