@@ -1,0 +1,8 @@
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_test.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_panel.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/edit_cache.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/rebuild_cache.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_test_autogen_timestamp_deps.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_test_autogen.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_panel_autogen_timestamp_deps.dir
+D:/Me/ruxinaai/jiekouTest/build/CMakeFiles/dobot_interface_panel_autogen.dir

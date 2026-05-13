@@ -1,0 +1,38 @@
+[
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_NETWORK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_test.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_test.dir\\dobot_interface_test_autogen\\mocs_compilation.cpp.obj -c D:\\Me\\ruxinaai\\jiekouTest\\build\\dobot_interface_test_autogen\\mocs_compilation.cpp",
+  "file": "D:/Me/ruxinaai/jiekouTest/build/dobot_interface_test_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/dobot_interface_test.dir/dobot_interface_test_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_NETWORK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_test.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_test.dir\\src\\main.cpp.obj -c D:\\Me\\ruxinaai\\jiekouTest\\src\\main.cpp",
+  "file": "D:/Me/ruxinaai/jiekouTest/src/main.cpp",
+  "output": "CMakeFiles/dobot_interface_test.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_NETWORK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_test.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_test.dir\\D_\\Me\\ruxinaai\\PanTheraSys\\src\\adapters\\dobot\\dobot_tcp_client.cpp.obj -c D:\\Me\\ruxinaai\\PanTheraSys\\src\\adapters\\dobot\\dobot_tcp_client.cpp",
+  "file": "D:/Me/ruxinaai/PanTheraSys/src/adapters/dobot/dobot_tcp_client.cpp",
+  "output": "CMakeFiles/dobot_interface_test.dir/D_/Me/ruxinaai/PanTheraSys/src/adapters/dobot/dobot_tcp_client.cpp.obj"
+},
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_panel.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_panel.dir\\dobot_interface_panel_autogen\\mocs_compilation.cpp.obj -c D:\\Me\\ruxinaai\\jiekouTest\\build\\dobot_interface_panel_autogen\\mocs_compilation.cpp",
+  "file": "D:/Me/ruxinaai/jiekouTest/build/dobot_interface_panel_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/dobot_interface_panel.dir/dobot_interface_panel_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_panel.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_panel.dir\\src\\panel_main.cpp.obj -c D:\\Me\\ruxinaai\\jiekouTest\\src\\panel_main.cpp",
+  "file": "D:/Me/ruxinaai/jiekouTest/src/panel_main.cpp",
+  "output": "CMakeFiles/dobot_interface_panel.dir/src/panel_main.cpp.obj"
+},
+{
+  "directory": "D:/Me/ruxinaai/jiekouTest/build",
+  "command": "D:\\software\\tools\\qt\\Tools\\mingw810_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0601 -D_WIN64 @CMakeFiles/dobot_interface_panel.dir/includes_CXX.rsp -g -std=c++2a -Wall -Wextra -Wpedantic -Wno-error=invalid-offsetof -o CMakeFiles\\dobot_interface_panel.dir\\D_\\Me\\ruxinaai\\PanTheraSys\\src\\adapters\\dobot\\dobot_tcp_client.cpp.obj -c D:\\Me\\ruxinaai\\PanTheraSys\\src\\adapters\\dobot\\dobot_tcp_client.cpp",
+  "file": "D:/Me/ruxinaai/PanTheraSys/src/adapters/dobot/dobot_tcp_client.cpp",
+  "output": "CMakeFiles/dobot_interface_panel.dir/D_/Me/ruxinaai/PanTheraSys/src/adapters/dobot/dobot_tcp_client.cpp.obj"
+}
+]

@@ -1,0 +1,1 @@
+ D:/software/tools/qt/6.2.0/mingw81_64/lib/libQt6Network.a D:/software/tools/qt/6.2.0/mingw81_64/lib/libQt6Widgets.a -lws2_32 D:/software/tools/qt/6.2.0/mingw81_64/lib/libQt6Gui.a D:/software/tools/qt/6.2.0/mingw81_64/lib/libQt6Core.a -lmpr -luserenv -ld3d11 -ldxgi -ldxguid -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
